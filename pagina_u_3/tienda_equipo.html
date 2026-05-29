@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Equipo & Suplementos - Core Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="imagenes/logo.png" width="69px" alt="Core Hub Logo">
+            </div>
+            <nav class="nav-menu">
+                <a href="tienda.html">Mujer</a>
+                <a href="tienda_hombre.html">Hombre</a>
+                <a href="tienda_equipo.html" class="active">Equipo</a>
+                <a href="index.html#hero-section" class="btn-nav-home">Inicio</a>
+                <a href="carrito.html" class="btn-cart" id="cart-trigger">
+                    🛒 Carrito <span id="cart-count">0</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="shop-hero hero-gradient">
+        <div class="container">
+            <h1>Tienda</h1>
+            <p>Home > Equipo</p>
+        </div>
+    </section>
+
+    <main class="container shop-layout">
+        <aside class="filters">
+            <h3>Categorías</h3>
+            <ul class="filter-list">
+                <li><strong>Suplementos</strong></li>
+                <li>Proteínas</li>
+                <li>Creatinas</li>
+                <li>Aminoácidos</li>
+            </ul>
+
+            <div class="filter-group">
+                <h4>Condición</h4>
+                <label><input type="checkbox"> Nuevo</label><br>
+                <label><input type="checkbox"> Oferta</label>
+            </div>
+
+            <div class="filter-group">
+                <h4>Ubicación</h4>
+                <p>México</p>
+                <p>Internacional</p>
+            </div>
+        </aside>
+
+        <section class="products-grid">
+            <div class="grid-header">
+                <h2>Resultados en Equipo</h2>
+                <div class="sort-options">
+                    Ordenar por: <strong>Relevancia</strong>
+                </div>
+            </div>
+
+            <div class="product-cards">
+                
+                <div class="shop-card">
+                    <div class="img-container">
+                        <img src="imagenes/TIENDA_EQUIPO/Captura de pantalla 2026-04-14 111801.png" class="img-mai" alt="Creatina Monohidratada">
+                    </div>
+                    <div class="card-info">
+                        <span class="tag-full tag-green">LLEGADA MAÑANA</span>
+                        <h4>Creatina Monohidratada Valara - 1000g</h4>
+                        <div class="rating">★★★★★ <span class="reviews">(120)</span></div>
+                        <p class="price">$ 850.00</p>
+                        <p class="shipping-info gratis">Envío gratis</p>
+                        
+                        <div class="card-size-selector">
+                            <button class="size-btn selected">1k</button>
+                        </div>
+                        <div class="quantity-control">
+                            <button class="btn-card-minus">-</button>
+                            <span class="card-quantity-val">1</span>
+                            <button class="btn-card-plus">+</button>
+                        </div>
+                        <button class="btn-add-to-cart" data-id="equipo-1" data-name="Creatina Monohidratada Valara - 1000g">Agregar al carrito</button>
+                    </div>
+                </div>
+
+                <div class="shop-card">
+                    <div class="img-container">
+                        <img src="imagenes/TIENDA_EQUIPO/img3.png" class="img-mai" alt="BCAAs & Glutamina">
+                    </div>
+                    <div class="card-info">
+                        <span class="placeholder-tag"></span>
+                        <h4>BCAAs & Glutamina Birdman - 485g</h4>
+                        <div class="rating">★★★★☆ <span class="reviews">(85)</span></div>
+                        <p class="price">$ 690.00</p>
+                        <p class="shipping-info"></p>
+                        
+                        <div class="card-size-selector">
+                            <button class="size-btn selected">U</button>
+                        </div>
+                        <div class="quantity-control">
+                            <button class="btn-card-minus">-</button>
+                            <span class="card-quantity-val">1</span>
+                            <button class="btn-card-plus">+</button>
+                        </div>
+                        <button class="btn-add-to-cart" data-id="equipo-2" data-name="BCAAs & Glutamina Birdman - 485g">Agregar al carrito</button>
+                    </div>
+                </div>
+
+                <div class="shop-card">
+                    <div class="img-container">
+                        <img src="imagenes/TIENDA_EQUIPO/img4.png" class="img-mai" alt="Amino Energy">
+                    </div>
+                    <div class="card-info">
+                        <span class="tag-full tag-orange">ENVÍO FULL</span>
+                        <h4>Optimum Nutrition Amino Energy - 30 Serv</h4>
+                        <div class="rating">★★★★★ <span class="reviews">(340)</span></div>
+                        <p class="price">$ 550.00</p>
+                        <p class="shipping-info full">Envío Full</p>
+                        
+                        <div class="card-size-selector">
+                            <button class="size-btn selected">30S</button>
+                        </div>
+                        <div class="quantity-control">
+                            <button class="btn-card-minus">-</button>
+                            <span class="card-quantity-val">1</span>
+                            <button class="btn-card-plus">+</button>
+                        </div>
+                        <button class="btn-add-to-cart" data-id="equipo-3" data-name="Optimum Nutrition Amino Energy - 30 Serv">Agregar al carrito</button>
+                    </div>
+                </div>
+
+                <div class="shop-card">
+                    <div class="img-container">
+                        <img src="imagenes/TIENDA_EQUIPO/img5.png" class="img-mai" alt="Ganchos Levantamiento">
+                    </div>
+                    <div class="card-info">
+                        <span class="tag-full tag-green">LLEGADA MAÑANA</span>
+                        <h4>Ganchos Para Levantamiento De Pesas Black</h4>
+                        <div class="rating">★★★★★ <span class="reviews">(120)</span></div>
+                        <p class="price">$ 850.00</p>
+                        <p class="shipping-info gratis">Envío gratis</p>
+                        
+                        <div class="card-size-selector">
+                            <button class="size-btn selected">U</button>
+                        </div>
+                        <div class="quantity-control">
+                            <button class="btn-card-minus">-</button>
+                            <span class="card-quantity-val">1</span>
+                            <button class="btn-card-plus">+</button>
+                        </div>
+                        <button class="btn-add-to-cart" data-id="equipo-4" data-name="Ganchos Para Levantamiento De Pesas Black">Agregar al carrito</button>
+                    </div>
+                </div>
+
+                <div class="shop-card">
+                    <div class="img-container">
+                        <img src="imagenes/TIENDA_EQUIPO/img3.png" class="img-man" alt="BCAAs & Glutamina">
+                    </div>
+                    <div class="card-info">
+                        <span class="placeholder-tag"></span>
+                        <h4>BCAAs & Glutamina Birdman - 485g</h4>
+                        <div class="rating">★★★★☆ <span class="reviews">(85)</span></div>
+                        <p class="price">$ 690.00</p>
+                        <p class="shipping-info"></p>
+                        
+                        <div class="card-size-selector">
+                            <button class="size-btn selected">U</button>
+                        </div>
+                        <div class="quantity-control">
+                            <button class="btn-card-minus">-</button>
+                            <span class="card-quantity-val">1</span>
+                            <button class="btn-card-plus">+</button>
+                        </div>
+                        <button class="btn-add-to-cart" data-id="equipo-5" data-name="BCAAs & Glutamina Birdman Duplicado">Agregar al carrito</button>
+                    </div>
+                </div>
+
+                <div class="shop-card">
+                    <div class="img-container">
+                        <img src="imagenes/TIENDA_EQUIPO/img4.png" class="img-man" alt="Amino Energy">
+                    </div>
+                    <div class="card-info">
+                        <span class="tag-full tag-orange">ENVÍO FULL</span>
+                        <h4>Optimum Nutrition Amino Energy - 30 Serv</h4>
+                        <div class="rating">★★★★★ <span class="reviews">(340)</span></div>
+                        <p class="price">$ 550.00</p>
+                        <p class="shipping-info full">Envío Full</p>
+                        
+                        <div class="card-size-selector">
+                            <button class="size-btn selected">30S</button>
+                        </div>
+                        <div class="quantity-control">
+                            <button class="btn-card-minus">-</button>
+                            <span class="card-quantity-val">1</span>
+                            <button class="btn-card-plus">+</button>
+                        </div>
+                        <button class="btn-add-to-cart" data-id="equipo-6" data-name="Optimum Nutrition Amino Energy Duplicado">Agregar al carrito</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="hero-gradient">
+        <div class="container">
+            <h2>COREHUB</h2>
+            <p>© 2026 CoreHub Fashion. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

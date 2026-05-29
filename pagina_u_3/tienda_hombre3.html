@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda Fashion - Core Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <div class="logo"><img src="imagenes/logo.png" width="64" alt=""></div>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="shop.html" class="active">Shop</a>
+                <a href="#">Products</a>
+                <a href="#">Pages</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="shop-hero hero-gradient">
+        <div class="container">
+            <h1>Fashion</h1>
+            <p>Home > Hombre</p>
+        </div>
+    </section>
+
+    <main class="container shop-layout">
+        <aside class="filters">
+            <h3>Filters</h3>
+            
+            <div class="filter-group">
+                <h4>Size</h4>
+                <div class="size-options">
+                    <button>S</button> <button class="selected">M</button> <button>L</button> <button>XL</button>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <h4>Colors</h4>
+                <div class="color-options">
+                    <span class="color-dot" style="background: #FF8A8A;"></span>
+                    <span class="color-dot" style="background: #FFB347;"></span>
+                    <span class="color-dot" style="background: #F0E68C;"></span>
+                    <span class="color-dot" style="background: #90EE90;"></span>
+                    <span class="color-dot" style="background: #AFEEEE;"></span>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <h4>Prices</h4>
+                <ul class="filter-list">
+                    <li>$0 - $50</li>
+                    <li>$50 - $100</li>
+                    <li>$100 - $150</li>
+                </ul>
+            </div>
+        </aside>
+
+        <section class="products-grid">
+            <div class="grid-header">
+                <span>Showing 1-9 of 20 results</span>
+                <select>
+                    <option>Best selling</option>
+                </select>
+            </div>
+
+            <div class="product-cards">
+                <div class="shop-card">
+                    <div class="img-container">
+                        <img src="imagenes/Tiendahombre/img13.png" alt="">
+                        
+                        <div class="badge-soldout">SOLD OUT</div>
+                        
+                    </div>
+                    <div class="card-info">
+                        <h4>UA Tech™ 2.0</h4>
+                        <p class="price">$ 499</p>
+                        <div class="item-colors">
+                            <span class="dot active" style="background: #D2B48C;"></span>
+                            <span class="dot" style="background: #000;"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="shop-card">
+    <div class="img-container">
+        <img src="imagenes/Tiendahombre/img14.png" class="img-main" alt="Double Take Hoodie">
+        <img src="imagenes/Tiendahombre/img15.png" class="img-hover" alt="Double Take Hoodie Back">
+        
+        <div class="badge-soldout"></div>
+    </div>
+    <div class="card-info">
+        <h4>UA Flex Fleece</h4>
+        <p class="price">$ 1,499</p>
+        <div class="item-colors">
+            <span class="dot active" style="background: #D2B48C;"></span>
+            <span class="dot" style="background: #000;"></span>
+        </div>
+    </div>
+</div>
+
+                <div class="shop-card">
+    <div class="img-container">
+        <img src="imagenes/Tiendahombre/img11.png" class="img-main" alt="Double Take Hoodie">
+        <img src="imagenes/Tiendahombre/img12.png" class="img-hover" alt="Double Take Hoodie Back">
+        
+        <div class="badge-soldout"></div>
+    </div>
+    <div class="card-info">
+        <h4>UA Tech™ texturizado</h4>
+        <p class="price">$ 899</p>
+        <div class="item-colors">
+            <span class="dot active" style="background: #D2B48C;"></span>
+            <span class="dot" style="background: #000;"></span>
+        </div>
+    </div>
+</div>
+            
+            <div class="pagination">
+                <span><a href="tienda_hombre.html">1</a></span><span><a href="Tienda_hombre2.html">2</a></span> <span  class="active"><a href="tienda_hombre3.html">3</a></span> <span>→</span>
+            </div>
+        </section>
+    </main>
+
+    <footer class="hero-gradient">
+        <div class="container">
+            <h2 style="margin-bottom: 20px;">COREHUB</h2>
+            <p>© 2026 CoreHub Fashion. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

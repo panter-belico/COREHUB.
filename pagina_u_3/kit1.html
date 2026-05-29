@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kit Primeros Pasos - Core Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="imagenes/logo.png" width="69px" alt="Core Hub Logo">
+            </div>
+            
+            <button class="menu-toggle" aria-label="Abrir menú">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <nav class="nav-menu">
+    <a href="tienda.html">Mujer</a>
+    <a href="tienda_hombre.html">Hombre</a>
+    <a href="tienda_equipo.html">Equipo</a>
+   
+    <a href="index.html#hero-section" class="btn-nav-home">Inicio</a>
+    
+    <a href="carrito.html" class="btn-cart" id="cart-trigger">
+    🛒 Carrito <span id="cart-count">0</span>
+</a>
+</nav>
+        </div>
+    </header>
+
+    <div class="subpage-header hero-gradient">
+        <div class="container">
+            <p class="header-quote">Tu primer paso es el más importante. Estamos aquí para hacerlo sencillo.</p>
+        </div>
+    </div>
+
+    <section class="product-section container">
+        <div class="product-intro">
+            <h2>Kit Primeros Pasos</h2>
+            <p>El camino más corto hacia tu mejor versión. Comienza hoy</p>
+        </div>
+
+        <div class="minimal-gallery">
+    <img src="imagenes/kit1/img1.png" class="gallery-img" alt="Producto 1" width="400">
+    <img src="imagenes/kit1/img2.png" class="gallery-img" alt="Producto 2" width="400">
+    <img src="imagenes/kit1/img3.png" class="gallery-img" alt="Producto 3" width="400">
+    <img src="imagenes/kit1/img4.png  " class="gallery-img" alt="Producto 4" width="400">
+</div>
+    <div class="action-buttons">
+            <div class="quantity-selector">
+                <button type="button" id="btn-minus">-</button>
+                <span id="quantity-val">1</span>
+                <button type="button" id="btn-plus">+</button>
+            </div>
+
+            <button class="btn-primary btn-add-to-cart" data-id="kit-1" data-name="Kit Primeros Pasos">Comprar</button>
+            
+            <button class="btn-secondary">Tienda</button>
+        </div>
+    </section>
+
+    <section class="testimonials container">
+        <h2>Testimonials</h2>
+        <p class="section-desc">Una breve descripción de lo que se dice y quién lo dice.</p>
+        
+        <div class="testimonial-grid">
+            <div class="testimonial-card">
+                <div class="user-info">
+                    <div class="avatar green">😊</div>
+                    <div>
+                        <strong>Carlos M.</strong>
+                        <span>Growth at Cocoon & Co.</span>
+                    </div>
+                </div>
+                <p>Por fin una tienda que no me abruma. El kit trae justo lo que necesito para empezar sin gastar de más. ¡Mis rutinas ahora tienen sentido!</p>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="user-info">
+                    <div class="avatar pink">😊</div>
+                    <div>
+                        <strong>Lucía P.</strong>
+                        <span>Lepidopterist at Butterflai</span>
+                    </div>
+                </div>
+                <p>La guía de ejercicios es muy completa, aunque me tomó un par de días entender bien cómo usar las bandas de resistencia al principio. Fuera de eso, un 10.</p>
+            </div>
+        </div>
+
+        <div class="back-home">
+            <a href="index.html">Regresar al inicio</a>
+        </div>
+    </section>
+
+    <footer class="hero-gradient footer-subpage">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h2>Namedly</h2>
+            </div>
+            <div class="footer-links">
+                <div class="link-group">
+                    <h4>Platform</h4>
+                    <a href="#">Individuals</a>
+                    <a href="#">Teams</a>
+                    <a href="#">Admins</a>
+                    <a href="#">Developers</a>
+                </div>
+                <div class="link-group">
+                    <h4>Features</h4>
+                    <a href="#">Core features</a>
+                    <a href="#">Pro experience</a>
+                    <a href="#">Integrations</a>
+                </div>
+                <div class="link-group">
+                    <h4>Learn more</h4>
+                    <a href="#">Blog</a>
+                    <a href="#">Case studies</a>
+                    <a href="#">Customer stories</a>
+                    <a href="#">Best practices</a>
+                </div>
+                <div class="link-group">
+                    <h4>Support</h4>
+                    <a href="#">Contact</a>
+                    <a href="#">Support</a>
+                    <a href="#">Legal</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
